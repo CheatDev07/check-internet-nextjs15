@@ -1,36 +1,56 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 📡 Check Internet Status in Next.js 15
 
-## Getting Started
+This project demonstrates how to handle **offline detection** in a **Next.js 15** application using the built-in `navigator.onLine` API to track real-time network status.
 
-First, run the development server:
+---
+
+## 🚀 Getting Started
+
+Follow the steps below to set up and run the project on your local machine:
+
+### 1️⃣ Clone the repository
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/CheatDev07/check-internet-nextjs15.git
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2️⃣ Navigate to the project directory
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+cd check-internet-nextjs15
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 3️⃣ Install dependencies
 
-## Learn More
+```bash
+npm install
+```
 
-To learn more about Next.js, take a look at the following resources:
+### 4️⃣ (Optional) Enable Styled Components support
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+If you want to use this project with **styled-components**, install the package:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm install styled-components
+```
 
-## Deploy on Vercel
+Then, recreate a file named **`StyleComponentRegistry.tsx`** and configure it to include your styled-components setup.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+##  Features
+
+* Tracks online/offline status with `navigator.onLine`
+* Provides a reusable `useNetwork` hook
+* Displays a custom offline banner via `NoInternetComponent`
+* Integrated with Next.js 15 App Router
+* Compatible with Styled Components
+
+---
+
+## 🖼️ Preview
+
+<img src="./image.png" alt="Project preview" width="600"/>
+
+---
+
